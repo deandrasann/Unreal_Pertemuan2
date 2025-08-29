@@ -1,0 +1,39 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/SS/QXUZ4IXFNKHCYFWERA1HQA.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/8I/HFL05AWIVBP8M8UXTV4H5K.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/AY/KLCRMXKI9WR2P0GDY96C36.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/K5/NQBPXM7AM8N39CBW4ZT57P.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/D7/E9LGKEM3QEWBMV8FOY00VF.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/2K/9VW5MI6FB4BJNBTLKIBRHW.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/7J/BNX3J2XIM38ZWPCMT490HL.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/MW/1JMCHWQVG1ZAEIIA4ZC49E.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/VS/XX060WNO6GEZU5BZQCLZPP.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/10/I2P9HWAFGSH5XOAGTCKY13.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/5F/EMYOOF4QTIKN68FUQQ257J.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/O6/OBA0DGG5AA2K0V9IPA42HL.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/JD/PLTC9GU4KQEWNI3ODBB1GD.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/RD/VGY7KQCJFVKKN9YH5B45UL.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/63/X3AN68LQSZQARVW13V5R83.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/5H/WU0C7FSK7OTOL0Q1FG0FB5.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/51/B1939KYI7OMFMYDFR9RUAX.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/VD/HG13JAPGW1JKTFSXBOABOT.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/ThirdPerson/_GENERATED/DEANDRA/Boolean_E553D7B9.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Minimal_Shelf.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Alpha.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_BaseColor.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Displacement.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Inst.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Metallic.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Normal.uasset",
+				"C:/Users/DEANDRA/Documents/Unreal Projects/Pertemuan2/Content/Material/Shelf_Roughness.uasset"
+			]
+		}
+	]
+}
